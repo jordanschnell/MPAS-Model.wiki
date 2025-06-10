@@ -11,7 +11,7 @@ The model has the capability to simulate tracers from a range of sources.
 
 **Dust Emissions**
 
-**Anthropogenic Emissions*
+**Anthropogenic Emissions**
 
 **BB emissions preprocessing and forecasting** 
 

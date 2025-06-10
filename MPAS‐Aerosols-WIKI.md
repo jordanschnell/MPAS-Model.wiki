@@ -4,6 +4,15 @@ Here you will find information on how to compile, build an experiment, and run a
 
 The model has the capability to simulate tracers from a range of sources.
 
+
+**Pollen Emissions**
+
+**Sea Salt Emissions**
+
+**Dust Emissions**
+
+**Anthropogenic Emissions*
+
 **BB emissions preprocessing and forecasting** 
 
 *Proposed Plan for Emissions Scaling:*

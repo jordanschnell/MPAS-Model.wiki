@@ -48,3 +48,23 @@ plastic_fine | Bulk microplastic, PM2.5
 
 </div></b>
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-47c7e105-7fff-5923-7561-1615c0b2c95a"><h1 dir="ltr" style="line-height:1.2;margin-top:24pt;margin-bottom:0pt;"><span style="font-size:16pt;font-family:Roboto,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Packages/Mechanism/Namelist combinations</span></h1><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+Package/Mechanism | Tracers | Namelist
+-- | -- | --
+mpas_smoke_in | Smoke_fine, smoke_coarse | Conifg_smoke_scheme = ‘on’
+mpas_anthro_in | Smoke_fine, smoke_coarse, dust_fine, dust_coarse, unspc_fine, unspc_coarse | Config_anthro_scheme = ‘on’
+simple_pollen | Polp_all, pols_all | config_pollen_scheme = ‘simple’
+speciated_pollen_primary | Polp_tree, polp_grass, polp_weed, pols_all | config_pollen_scheme = ‘speciated_primary_only”
+speciated_pollen_rupture | Polp_tree, polp_grass, polp_weed, pols_tree, pols_grass, pols_weed | config_pollen_scheme = ‘speciated’
+mpas_dust_in | Dust_fine, dust_coarse | Config_dust_scheme = ‘on’
+mpas_ssalt_in | Ssalt_fine, ssalt_coarse | Config_ssalt_scheme = ‘on’
+mpas_volc_in | Vash_fine, vash_coarse | NOT AVAILABLE
+mpas_bact_in | bact_fine | NOT AVAILABLE
+mpas_mold_in | mold_fine | NOT AVAILABLE
+mpas_plastic_in | plastic_fine | NOT AVAILABLE
+mpas_sna_in | No3_a_fine, so4_a_fine, nh4_a_fine, nh3, so2 | NOT AVAILABLE
+mpas_dms_in | dms | NOT AVAILABLE
+mpas_aerosols_in | ?? | ??
+  |   |  
+
+</div></b>
